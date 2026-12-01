@@ -1,0 +1,11 @@
+SUCURSAL,SEDE,SERVICIO,UBICACIÓN,EQUIPO,MARCA,MODELO,AÑO,MES,DÍA,FECHA,DÍAS,ESTADO,ÚLTIMO ESTADO ENVIADO,FECHA DE ENVÍO,PERIODICIDAD,REALIZADO
+Ibagué,Sede A,Odontología,Consultorio Odontología,Equipo A,Marca A,Modelo A,2026,1,23,,,,,,MENSUAL,FALSE
+Montería,Sede B,UCI,UCI Pabellón A,Equipo B,Marca B,Modelo B,2026,1,23,,,,,,MENSUAL,FALSE
+Bogotá,Sede C,UCI,UCI Pabellón A,Equipo C,Marca C,Modelo C,2026,1,23,,,,,,MENSUAL,FALSE
+Manizales,Sede D,UCI,UCI Pabellón B,Equipo D,Marca D,Modelo D,2026,2,23,,,,,,BIMESTRAL,FALSE
+Cali,Sede E,Radiología,Cuarto de RX,Equipo E,Marca E,Modelo E,2026,2,23,,,,,,BIMESTRAL,FALSE
+Tunja,Sede F,Cardiología,Laboratorio de Cardio,Equipo F,Marca F,Modelo F,2026,2,23,,,,,,BIMESTRAL,FALSE
+Medellín,Sede G,Cirugía,Quirófano 1,Equipo G,Marca G,Modelo G,2026,3,23,,,,,,TRIMESTRAL,FALSE
+Pasto,Sede H,Central de Esterilización,Esterilización Piso 1,Equipo H,Marca H,Modelo H,2026,6,23,,,,,,SEMESTRAL,FALSE
+Neiva,Sede I,Mamografía,Sala Mamografía,Equipo I,Marca I,Modelo I,2026,6,23,,,,,,SEMESTRAL,FALSE
+Popayán,Sede J,Odontología,Cuarto de Rayos Dental,Equipo J,Marca J,Modelo J,2026,12,23,,,,,,ANUAL,FALSE

@@ -1,0 +1,11 @@
+SUCURSAL,SEDE,SERVICIO,UBICACIÓN,EQUIPO,MARCA,MODELO,AÑO,MES,DÍA,FECHA,DÍAS,ESTADO,ÚLTIMO ESTADO ENVIADO,FECHA DE ENVÍO,PERIODICIDAD,REALIZADO
+Río Negro,Sede A,Nutrición,Laboratorio Nutrición,Equipo A,Marca A,Modelo A,2026,3,1,,,,,,ANUAL,FALSE
+Bosque Real,Sede B,Laboratorio,Box 1,Equipo B,Marca B,Modelo B,2026,3,1,,,,,,ANUAL,FALSE
+La Florida,Sede C,Pediatría,Pabellón C,Equipo C,Marca C,Modelo C,2026,3,1,,,,,,ANUAL,FALSE
+Santa Rosa,Sede D,Neonatología,Box 1,Equipo D,Marca D,Modelo D,2026,3,1,,,,,,ANUAL,FALSE
+San Isidro,Sede E,Consulta Externa,Consultorio 1,Equipo E,Marca E,Modelo E,2026,4,1,,,,,,SEMESTRAL,FALSE
+Alto Prado,Sede F,Farmacia,Almacén,Equipo F,Marca F,Modelo F,2026,4,1,,,,,,SEMESTRAL,FALSE
+Miraflores,Sede G,UCI,Pabellón B,Equipo G,Marca G,Modelo G,2026,4,1,,,,,,SEMESTRAL,FALSE
+Villa Luz,Sede H,Emergencias,Triage,Equipo H,Marca H,Modelo H,2026,5,1,,,,,,ANUAL,FALSE
+Cumbres,Sede I,Maternidad,Sala de Partos,Equipo I,Marca I,Modelo I,2026,5,1,,,,,,ANUAL,FALSE
+Jardines,Sede J,Cirugía,Quirófano 2,Equipo J,Marca J,Modelo J,2026,6,1,,,,,,ANUAL,FALSE
