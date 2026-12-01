@@ -20,7 +20,18 @@ Healthcare providers in Colombia must run a preventive maintenance programme for
 
 ![Control sheet with traffic-light statuses (simulated data)](docs/sheet-preview.png)
 
-## Results of the pilot test
+## Where it comes from: a real deployment (2024)
+
+The idea started during my biomedical engineering internship at a national healthcare provider in Colombia. Working in a two-person intern team, we built and deployed a first version of this reminder system in Google Sheets and Apps Script for two regulatory deadlines across all of the network's sites:
+
+- **Autoclave requalification and validation**, required every 12 months by Resolution 2183 of 2004.
+- **Quality control and practice licences for X-ray equipment**, under Resolution 482 of 2018.
+
+Reminders went out 60, 30, 15 and 0 days before each due date. During the two-month pilot (June–August 2024), **15 of 15 autoclave reminders and 7 of 7 X-ray quality-control reminders** were sent on time. The project closed with training for the biomedical engineering staff and separate user and administrator guides.
+
+That code and data belong to the institution and are not published here. This repository is a later, general-purpose version for preventive maintenance and calibration, rebuilt and validated with simulated data.
+
+## Results of the pilot test (simulated data)
 
 Validated in a simulated environment with two sheets of 80 devices each (160 records, all fictitious), running the daily trigger for four days.
 
@@ -71,7 +82,9 @@ Google Sheets · Google Apps Script (JavaScript) · GmailApp · time-driven trig
 - Cada estado se notifica una sola vez; el urgente se repite hasta que la tarea se marca como realizada.
 - Al marcar la casilla de realizado, la fecha avanza según la periodicidad y el ciclo se reinicia.
 
-**Prueba piloto** con 160 equipos simulados durante cuatro días: 12 de 12 correos esperados enviados, sin duplicados, 13,3 equipos por correo en promedio y una reducción estimada del 87,5 % en el tiempo de gestión frente al método manual. Los pasos de instalación están en la sección *Set up*.
+**Origen real (2024):** durante mi práctica de ingeniería biomédica en una IPS con sedes en todo el país, en un equipo de dos practicantes, desarrollamos e implementamos una primera versión para la recalificación de autoclaves (Resolución 2183 de 2004) y el control de calidad y las licencias de equipos de rayos X (Resolución 482 de 2018), con avisos a 60, 30, 15 y 0 días. En la prueba piloto de junio a agosto de 2024 se enviaron a tiempo 15 de 15 avisos de autoclaves y 7 de 7 de control de calidad. Ese código y esos datos pertenecen a la institución y no se publican aquí.
+
+**Prueba piloto de esta versión** con 160 equipos simulados durante cuatro días: 12 de 12 correos esperados enviados, sin duplicados, 13,3 equipos por correo en promedio y una reducción estimada del 87,5 % en el tiempo de gestión frente al método manual. Los pasos de instalación están en la sección *Set up*.
 
 ---
 
